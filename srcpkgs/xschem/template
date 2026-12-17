@@ -1,0 +1,16 @@
+# Template file for 'xschem'
+pkgname=xschem
+version=3.4.7
+revision=1
+build_style=configure
+configure_args="--prefix=/usr"
+hostmakedepends="flex bison pkg-config"
+makedepends="libX11-devel libXrender-devel libxcb-devel cairo-devel
+ tcl-devel tk-devel libXpm-devel libjpeg-turbo-devel"
+short_desc="Hierarchical schematic capture with SPICE/VHDL/Verilog netlisting"
+maintainer="Numair Dubas <Numair2644@protonmail.com>"
+license="GPL-2.0-or-later"
+homepage="https://xschem.sourceforge.io/stefan/index.html"
+changelog="https://raw.githubusercontent.com/StefanSchippers/xschem/refs/heads/master/Changelog"
+distfiles="https://codeberg.org/stef_xschem/xschem/archive/${version}.tar.gz"
+checksum=8f6c7165c38f528b6cbae8f9fae72cde3b765652df90597011a5f7b5e7fdb273
